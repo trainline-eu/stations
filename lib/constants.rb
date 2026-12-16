@@ -399,6 +399,7 @@ module Constants
     "7681",  # Munich Airport
     "16130", # Munich Airport
     "32267", # Frankfurt Hahn
+    "34277", # Turin Cuneo Airport
     "34612", # Munich Airport
     "34613", # Munich Airport
     "34620", # Brindisi Airport
