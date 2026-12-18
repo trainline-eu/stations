@@ -102,6 +102,8 @@ Column Name | Notes
 `benerail_is_enabled` |
 `westbahn_id` |
 `westbahn_is_enabled` |
+`samtrafiken_id` | Samtrafiken (Sweden) 9-digit stop place id, i.e. the number in `urn:x_swe:stn:<id>`.
+`samtrafiken_is_enabled` |
 
 #### Internationalisation
 
