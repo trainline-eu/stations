@@ -281,6 +281,7 @@ module Constants
     "obb_id"               => '[0-9]{6,7}',                             # 123456, 1234567
     "ouigo_id"             => '[A-Z]{2}[A-Z1]|[A-Z]{5}',                # ABC, AB1, FRABC
     "renfe_id"             => '([0-9]{5}[0-9]{2}?|[A-Z]{3}[A-Z -]{2})', # 12345, 1234567, ABCDE, ABC D, ABCD-
+    "samtrafiken_id"       => '[0-9]{9}',                               # 740000001
     "sncf_id"              => '[A-Z]{5}',                               # AZERT
     "sncf_tvs_id"          => '[A-Z]{3}(_TRANS|_PSL)?',                 # ABC, ABC_TRANS, ABC_PSL
     "trenitalia_id"        => '[0-9]{7}',                               # 1234567
@@ -303,6 +304,7 @@ module Constants
     "ntv",
     "obb",
     "renfe",
+    "samtrafiken",
     "smt",
     "sncf",
     "trenitalia",
