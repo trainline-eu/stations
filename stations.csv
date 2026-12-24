@@ -30039,7 +30039,7 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 32264;Brod;brod;;;45.147055;18.003848;;;BA;Europe/Sarajevo;t;f;f;t;f;f;;;f;;f;;f;;f;BABOD;t;13228;t;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv32264;
 32265;Corigliano;corigliano;;;41.281366;13.913065;;;IT;Europe/Rome;t;f;f;t;f;f;;;f;;f;;f;;f;;f;14808;t;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv32265;
 32266;Ellmau;ellmau;;;47.514784;12.302258;;;AT;Europe/Vienna;t;f;f;f;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv32266;
-32267;Frankfurt Hahn;frankfurt-hahn;;;49.946788;7.270911;;;DE;Europe/Berlin;f;f;t;t;f;f;;;f;;f;;f;;f;@DEFAMFHF;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv32267;HHH
+32267;Frankfurt Hahn;frankfurt-hahn;;;49.946788;7.270911;;;DE;Europe/Berlin;f;f;t;t;f;f;;;f;;f;;f;;f;@DEFAMFHF;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv32267;HHN
 32268;Ginjal (Belmonte);ginjal-belmonte;;;40.36623;-7.35269;;;PT;Europe/Lisbon;t;f;f;t;f;f;;;f;;f;;f;812486c5091040af9932ca09ee748261;t;;f;13878;t;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv32268;
 32270;Kyiv;kyiv;;;50.4501;30.5234;;;UA;Europe/Kyiv;t;f;f;t;f;f;;;f;;f;2296001;f;;f;UAIEV;t;15898;t;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;Kyiw;;;;;;;Kyjev;;Kijev;キエフ;키예프;Kijów;;Киев;;;;urn:trainline:public:nloc:csv32270;
 32271;Krnica;krnica;;;44.972778;14.017028;;;HR;Europe/Zagreb;t;f;f;f;t;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv32271;
