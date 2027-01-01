@@ -32296,7 +32296,7 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 35203;Nova Milanese;nova-milanese;;;45.59682;9.20232;;;IT;Europe/Rome;t;f;f;t;f;f;;;f;;f;;f;;f;ITNMI;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35203;
 35204;Bosanska;bosanska;;;44.226070;17.657137;;;BA;Europe/Sarajevo;t;f;f;t;f;f;;;f;;f;;f;;f;BABOS;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35204;
 35205;Quattromiglia;quattromiglia;;;39.353538;16.237039;;;IT;Europe/Rome;t;f;f;t;f;f;;;f;;f;;f;;f;ITQUT;t;37791;t;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35205;
-35206;Basići;basici;;;45.111407;13.997355;;;BA;Europe/Sarajevo;t;f;f;f;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35206;
+35206;Basići;basici;;;45.111407;13.997355;;;HR;Europe/Zagreb;t;f;f;f;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35206;
 35207;Cergy-Pontoise;cergy-pontoise;;;49.035028;2.082361;;;FR;Europe/Paris;t;f;f;t;f;f;;;f;;f;;f;;f;FRCPI;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35207;
 35208;Donja Livadica;donja-livadica;;;44.355249;21.138369;;;RS;Europe/Belgrade;t;f;f;f;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35208;
 35209;Bytów;bytow;;;54.171347;17.487590;;;PL;Europe/Warsaw;t;f;f;t;f;f;;;f;;f;;f;;f;PLBTO;t;34751;t;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35209;
@@ -32648,7 +32648,7 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 35555;Supetar;supetar;;;43.384101;16.556777;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRSUP;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35555;
 35556;Jakovici;jakovici;;;45.211329;13.809324;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRJAK;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35556;
 35557;Cerovlje;cerovlje;;;45.274914;14.011460;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRCEO;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35557;
-35558;Poljane;poljane;;;45.315143;14.243597;;;SI;Europe/Ljubljana;t;f;f;t;f;f;;;f;;f;;f;;f;SIPOJ;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35558;
+35558;Poljane;poljane;;;45.315143;14.243597;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;SIPOJ;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35558;
 35559;Vižinada;vizinada;;;45.329730;13.757627;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRVII;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35559;
 35560;Rocko Polje;rocko-polje;;;45.372166;14.080799;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRROK;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35560;
 35561;Podravski Podgajci;podravski-podgajci;;;45.7322;18.2637;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRPPA;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35561;
@@ -32659,11 +32659,11 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 35566;Pavlovac;pavlovac;;;44.507513;15.545875;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRPAV;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35566;
 35567;Milna;milna;;;43.326998;16.448368;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRMIL;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35567;
 35568;Sošići;sosici;;;45.115139;13.751939;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRSOI;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35568;
-35569;Hreljići;hreljici;;;45.012003;13.995886;;;BA;Europe/Sarajevo;t;f;f;t;f;f;;;f;;f;;f;;f;HRHRI;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35569;
+35569;Hreljići;hreljici;;;45.012003;13.995886;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRHRI;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35569;
 35570;Cestarska Kuca;cestarska-kuca;;;45.007;13.8116;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRCST;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35570;
 35571;Kornic;kornic;;;45.0393;14.6191;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRKON;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35571;
 35572;Miškovići;miskovici;;;44.337853;15.227981;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRMIK;t;29801;t;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35572;
-35573;Vranja;vranja;;;45.318657;14.172739;;;BA;Europe/Sarajevo;t;f;f;t;f;f;;;f;;f;;f;;f;BAVRA;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35573;
+35573;Vranja;vranja;;;45.318657;14.172739;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;BAVRA;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35573;
 35574;Komin;komin;;;43.043401;17.528519;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRKOM;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35574;
 35575;Červar-porat;cervar-porat;;;45.273737;13.600373;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HREPO;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35575;
 35576;Kaštelir;kastelir;;;45.300523;13.686563;;;HR;Europe/Zagreb;t;f;f;t;f;f;;;f;;f;;f;;f;HRKST;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv35576;
@@ -35756,7 +35756,7 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 38676;Dubrava;dubrava;;;45.838013;16.538333;;;HR;Europe/Zagreb;t;f;f;f;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv38676;
 38677;Vrhi Pregradski;vrhi-pregradski;;;46.174982;15.752961;;;HR;Europe/Zagreb;t;f;f;f;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv38677;
 38678;Kaufungen;kaufungen;;;51.2907;9.5647;;;DE;Europe/Berlin;t;f;f;f;f;f;;;f;;f;;f;;f;DEKAU;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv38678;
-38679;Špiljani;spiljani;;;42.91035;20.340414;;;HU;Europe/Budapest;t;f;f;f;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv38679;
+38679;Špiljani;spiljani;;;42.91035;20.340414;;;RS;Europe/Belgrade;t;f;f;f;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv38679;
 38680;Veselinovo;veselinovo;;;42.532553;26.544457;;;BG;Europe/Sofia;t;f;f;t;f;f;;;f;;f;;f;;f;BGVES;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv38680;
 38681;Marina di Fuscaldo;marina-di-fuscaldo;;;39.423853;16.007574;;;IT;Europe/Rome;t;f;f;t;f;f;;;f;;f;;f;;f;ITMDF;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv38681;
 38682;Silagalys;silagalys;;;55.67337;24.36669;;;LT;Europe/Vilnius;t;f;f;t;f;f;;;f;;f;;f;;f;LTILG;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv38682;
@@ -36156,7 +36156,7 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 39076;Meißen Triebischtal Karl-Niesner-Straße;meissen-triebischtal-karl-niesner-strasse;;;51.154428;13.462029;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8070839;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39076;
 39077;Entringen Obere Straße;entringen-obere-strasse;;;48.556303;8.963584;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8070864;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39077;
 39078;Oppenheim Postplatz;oppenheim-postplatz;;;49.855799;8.357989;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8070870;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39078;
-39079;Alsheim Rathaus;alsheim-rathaus;;;49.765765;0.834032;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8070871;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39079;
+39079;Alsheim Rathaus;alsheim-rathaus;;;49.765765;8.34032;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8070871;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39079;
 39080;Mettenheim Rathaus;mettenheim-rathaus;;;49.740218;8.326317;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8070872;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39080;
 39081;Höste;hoste;;;52.158946;7.921087;;;DE;Europe/Berlin;f;f;f;f;f;f;;;f;;f;8070884;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39081;
 39082;Rheinsheim Schule;rheinsheim-schule;;;49.232651;8.40966;;;DE;Europe/Berlin;f;f;f;f;f;f;;;f;;f;8070890;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39082;
@@ -36226,7 +36226,7 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 39146;St. Goar Fähre;st-goar-fahre;;;50.149857;7.717769;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8071778;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39146;
 39147;Arensdorf (Köthen) Badegaster Weg;arensdorf-kothen-badegaster-weg;;;51.710348;12.01242;;;DE;Europe/Berlin;f;f;f;f;f;f;;;f;;f;8071797;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39147;
 39148;Dettum Kirche;dettum-kirche;;;52.173571;10.667247;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8071799;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39148;
-39149;Entringen Hauffstraße;entringen-hauffstrasse;;;48.552793;0.896632;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8071802;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39149;
+39149;Entringen Hauffstraße;entringen-hauffstrasse;;;48.552793;8.96632;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8071802;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39149;
 39150;Wiesengrund-Klinge;wiesengrund-klinge;;;51.742395;14.519637;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8071822;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39150;
 39151;Nieder-Ohmen Brücke Merlauer Straße;nieder-ohmen-brucke-merlauer-strasse;;;50.645971;9.032837;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8071824;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39151;
 39152;Romrod Kirche;romrod-kirche;;;50.713849;9.219004;;;DE;Europe/Berlin;f;f;f;t;f;f;;;f;;f;8071840;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv39152;
@@ -63510,11 +63510,11 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 67730;Zboriv;zboriv;;;49.675876;25.121126;;;UA;Europe/Kyiv;t;f;f;t;t;f;;;f;;f;;f;;f;UAZBO;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67730;
 67731;Ostroh;ostroh;;;50.329098;26.525326;;;UA;Europe/Kyiv;t;f;f;t;t;f;;;f;;f;;f;;f;UAOST;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67731;
 67732;Brody;brody;;;50.075138;25.140478;;;RU;Europe/Moscow;f;f;f;f;f;f;;;f;;f;;f;;f;UABDY;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67732;
-67733;Gumna;gumna;;;49.765388;18.701241;;;MK;Europe/Skopje;f;f;f;t;f;f;;;f;;f;;f;;f;MKGUM;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67733;
+67733;Gumna;gumna;;;49.765388;18.701241;;;PL;Europe/Warsaw;f;f;f;t;f;f;;;f;;f;;f;;f;MKGUM;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67733;
 67734;Khorol;khorol;;;49.785820;33.270580;;;RU;Europe/Moscow;f;f;f;t;f;f;;;f;;f;;f;;f;RUKHO;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67734;
 67735;Romny;romny;;;50.734163;33.519377;;;RU;Europe/Moscow;t;f;f;t;t;f;;;f;;f;;f;;f;UARON;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67735;
-67736;Rudka;rudka;;;50.039901;20.889655;;;UA;Europe/Kyiv;f;f;f;t;f;f;;;f;;f;;f;;f;PLRUK;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67736;
-67737;Berezhany;berezhany;;;49.445388;24.951672;;;BY;Europe/Minsk;f;f;f;t;f;f;;;f;;f;;f;;f;BYBER;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67737;
+67736;Rudka;rudka;;;50.039901;20.889655;;;PL;Europe/Warsaw;f;f;f;t;f;f;;;f;;f;;f;;f;PLRUK;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67736;
+67737;Berezhany;berezhany;;;49.445388;24.951672;;;UA;Europe/Kyiv;f;f;f;t;f;f;;;f;;f;;f;;f;BYBER;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67737;
 67738;Kupiansk;kupiansk;;;49.70923;37.61172;;;UA;Europe/Kyiv;t;f;f;t;t;f;;;f;;f;;f;;f;UAKUP;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67738;
 67739;Mel’nytsya-Podil’s’ka;melnytsya-podilska;;;48.60791;26.16682;;;UA;Europe/Kyiv;f;f;f;t;f;f;;;f;;f;;f;;f;UAMEI;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67739;
 67740;Monastyrys’ka;monastyryska;;;49.09068;25.17746;;;UA;Europe/Kyiv;f;f;f;t;f;f;;;f;;f;;f;;f;UANSA;t;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv67740;
@@ -63744,7 +63744,7 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 67964;Selzthal Bahnhof (Vorplatz);selzthal-bahnhof-vorplatz;;;47.550338;14.313559;17731;;AT;Europe/Vienna;f;f;f;f;f;f;;;f;;f;8172324;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;Зельцталь;;;塞尔茨塔尔;urn:trainline:public:nloc:csv67964;
 67965;Fribourg gare;fribourg-gare;;;46.803622;7.1501;6382;;CH;Europe/Zurich;f;f;f;f;f;f;;;f;;f;8504881;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;Freiburg;;Friburgo;;Friburgo;;;;;;フリブール;;Fryburg;Friburgo;Фрибур;;;;urn:trainline:public:nloc:csv67965;
 67966;Winterthur Hauptbahnhof;winterthur-hauptbahnhof;;;47.499324;8.723806;6040;;CH;Europe/Zurich;f;f;f;f;f;f;;;f;;f;8506899;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;Winterthour;;;;;;;ヴィンタートゥール;빈터투어;;;Винтертур;;;温特图尔;urn:trainline:public:nloc:csv67966;
-67967;Luzern Bahnhofquai;luzern-bahnhofquai;;;47.051329;8.310221;32497;;PT;Europe/Lisbon;f;f;f;f;t;f;;;f;;f;8508492;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;Лола;;;;urn:trainline:public:nloc:csv67967;
+67967;Luzern Bahnhofquai;luzern-bahnhofquai;;;47.051329;8.310221;6353;;CH;Europe/Zurich;f;f;f;f;t;f;;;f;;f;8508492;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;Lucerne;Lucerna;Lucerne;Lucerna;;;Lucern;;;ルツェルン;루체른;Lucerna;Lucerna;Люцерн;;;卢塞恩;urn:trainline:public:nloc:csv67967;
 67968;Nyon gare;nyon-gare;;;46.384536;6.236473;6190;;CH;Europe/Zurich;f;f;f;f;f;f;;;f;;f;8570000;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;Ньон;;;;urn:trainline:public:nloc:csv67968;
 67969;Poschiavo Stazione;poschiavo-stazione;;;46.324209;10.054569;6036;;CH;Europe/Zurich;f;f;f;f;f;f;;;f;;f;8574796;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;ポスキアーヴォ;;;;Поскьяво;;;波斯基亞沃;urn:trainline:public:nloc:csv67969;
 67970;Biel/Bienne Bahnhof/Gare;biel-bienne-bahnhof-gare;;;47.133472;7.243319;6374;;CH;Europe/Zurich;f;f;f;f;f;f;;;f;;f;8576391;t;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;ビール;빌;;Bienna;Биль;;;比爾;urn:trainline:public:nloc:csv67970;
@@ -70449,7 +70449,7 @@ id;name;slug;uic;uic8_sncf;latitude;longitude;parent_station_id;hub_id;country;t
 74669;Moliets-et-Maa;moliets-et-maa;;;43.84867;-1.358814;;;FR;Europe/Paris;t;f;f;t;f;f;;;f;;f;;f;2b322d71c2244241bedd57ca7247848a;t;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv74669;
 74670;Minihy-Treguier;minihy-treguier;;;48.779036;-3.238814;;;FR;Europe/Paris;t;f;f;t;f;f;;;f;;f;;f;d4b3a80541aa4d0abf2573100028694f;t;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv74670;
 74671;Vieux-Boucau-les-Bains;vieux-boucau-les-bains;;;43.7896;-1.39504;;;FR;Europe/Paris;t;f;f;t;f;f;;;f;;f;;f;80614742193c423ca300dc0570c72dbc;t;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv74671;
-74672;Lucca Via Gaetano Luporini;lucca-via-gaetano-luporini;;;43.8409;10.4902;19455;;FR;Europe/Paris;f;f;f;t;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;LUX;t;;f;;;f;;f;;f;;f;;f;f;;;;;Lucques;;;;;;;ルッカ;;Lukka;;Лукка;;;;urn:trainline:public:nloc:csv74672;
+74672;Lucca Via Gaetano Luporini;lucca-via-gaetano-luporini;;;43.8409;10.4902;19455;;IT;Europe/Rome;f;f;f;t;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;;f;;;;LUX;t;;f;;;f;;f;;f;;f;;f;f;;;;;Lucques;;;;;;;ルッカ;;Lukka;;Лукка;;;;urn:trainline:public:nloc:csv74672;
 74673;Bratislava-Petrzalka;bratislava-petrzalka;;;48.121297;17.099533;29295;;SK;Europe/Bratislava;f;f;f;t;f;f;;;f;;f;;f;;f;;f;;f;;f;5600582;t;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv74673;
 74674;Palermo Libertà;palermo-liberta;;;38.143575;13.341745;22186;;IT;Europe/Rome;f;f;f;t;f;f;;;f;;f;;f;;f;;f;;f;;f;;f;8312075;t;S12075;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;Palerme;;;;;;;パレルモ;팔레르모;;;Палермо;;;巴勒莫市;urn:trainline:public:nloc:csv74674;
 74675;Orléans – Avenue de Paris;orleans-avenue-de-paris;8774424;87744243;47.90828;1.90423;4894;;FR;Europe/Paris;f;f;f;f;f;f;FRKHB;;t;;f;;f;;f;;f;;f;;f;;f;;f;;;;;f;;f;;;f;;f;;f;;f;;f;f;;;;;;;;;;;;;;;;;;;;urn:trainline:public:nloc:csv74675;
